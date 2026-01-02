@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Div and Span Example</title>
+<style>
+  body { font-family: Arial; 
+         margin: 0; 
+         background: white; }
+
+  .header { 
+    background: navy; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; 
+}
+  .nav { 
+    background: blue; 
+    text-align: center; 
+    padding: 5px; 
+}
+  .nav span { 
+    color: white; 
+    margin: 0 10px; 
+    cursor: pointer; 
+}
+  .container { 
+    display: flex; 
+    margin: 10px; 
+    gap: 10px; 
+}
+  .content { 
+    flex: 3; 
+    background: white; 
+    padding: 10px; 
+}
+  .sidebar { 
+    flex: 1; 
+    background: whitesmoke; 
+    padding: 10px; 
+}
+  .footer { 
+    background: navy; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; 
+}
+  .highlight { 
+    color: brown; 
+    font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Div & Span Layout</h1>
+</div>
+
+<div class="nav">
+  <span>Home</span>
+  <span>About</span>
+  <span>Contact</span>
+</div>
+
+<div class="container">
+  <div class="content">
+    <p>This is <span class="highlight">main content</span> area using div and span.</p>
+  </div>
+  <div class="sidebar">
+    <p>Sidebar info here.</p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&copy; 2025 My Simple Layout</p>
+</div>
+
+</body>
+</html>

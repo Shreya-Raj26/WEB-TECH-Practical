@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Responsive Page</title>
+<style>
+  /* Mobile-first base style */
+  body {
+    font-family: Arial;
+    margin: 0;
+    background: white;
+  }
+
+  header, footer {
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  nav {
+    background: blue;
+    text-align: center;
+  }
+
+  nav a {
+    color: white;
+    margin: 0 1rem;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;  /* Mobile view: stacked */
+    padding: 1rem;
+  }
+
+  article, aside {
+    background: white;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+  }
+
+  /* Web page view */
+  @media (min-width: 600px) {
+    main {
+      flex-direction: row;   /* Side by side */
+    }
+    article { flex: 3; }
+    aside { flex: 1; margin-left: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My Responsive Page</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</nav>
+
+<main>
+  <article>
+    <h2>Welcome</h2>
+    <p>This layout adjusts automatically using media queries.</p>
+  </article>
+
+  <aside>
+    <h3>Sidebar</h3>
+    <p>Additional info here.</p>
+  </aside>
+</main>
+
+<footer>
+  <p>&copy; 2025 Responsive Design</p>
+</footer>
+</body>
+</html>

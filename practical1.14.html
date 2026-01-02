@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>var, let and const Scope</title>
+</head>
+<body>
+
+<h2>Check Console for Output</h2>
+
+<script>
+    {
+        var x = 10;     // var → function scoped
+        let y = 20;     // let → block scoped
+        const z = 30;   // const → block scoped
+
+        console.log("Inside block:");
+        console.log("x =", x);
+        console.log("y =", y);
+        console.log("z =", z);
+    }
+
+    console.log("Outside block:");
+    console.log("x =", x);
+</script>
+</body>
+</html>

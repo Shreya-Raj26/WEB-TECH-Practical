@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conditional Statements and Looping</title>
+</head>
+<body>
+
+<h1>JavaScript Conditional Statements & Looping</h1>
+
+<!-- a) Voting Eligibility -->
+<h2>a) Check Voting Eligibility</h2>
+Enter Age:
+<input type="number" id="age">
+<button onclick="checkVote()">Check</button>
+<p id="voteResult"></p>
+
+<script>
+    function checkVote() {
+        var age = document.getElementById("age").value;
+        if (age >= 18) {
+            document.getElementById("voteResult").innerHTML =
+                "You are eligible to vote.";
+        } else {
+            document.getElementById("voteResult").innerHTML =
+                "You are not eligible to vote.";
+        }
+    }
+</script>
+
+<!-- b) Even or Odd -->
+<h2>b) Check Even or Odd</h2>
+Enter Number:
+<input type="number" id="num">
+<button onclick="checkEvenOdd()">Check</button>
+<p id="evenOddResult"></p>
+
+<script>
+    function checkEvenOdd() {
+        var num = document.getElementById("num").value;
+        if (num % 2 == 0) {
+            document.getElementById("evenOddResult").innerHTML =
+                num + " is Even.";
+        } else {
+            document.getElementById("evenOddResult").innerHTML =
+                num + " is Odd.";
+        }
+    }
+</script>
+
+<!-- c) Sum of first 10 natural numbers -->
+<h2>c) Sum of First 10 Natural Numbers (for loop)</h2>
+<button onclick="sumNatural()">Calculate</button>
+<p id="naturalSumResult"></p>
+
+<script>
+    function sumNatural() {
+        var sum = 0;
+        for (var i = 1; i <= 10; i++) {
+            sum += i;
+        }
+        document.getElementById("naturalSumResult").innerHTML =
+            "Sum = " + sum;
+    }
+</script>
+
+<!-- d) Sum of first 10 even numbers -->
+<h2>d) Sum of First 10 Even Numbers (while loop)</h2>
+<button onclick="sumEven()">Calculate</button>
+<p id="evenSumResult"></p>
+
+<script>
+    function sumEven() {
+        var sum = 0;
+        var count = 1;
+        var num = 2;
+
+        while (count <= 10) {
+            sum += num;
+            num += 2;
+            count++;
+        }
+        document.getElementById("evenSumResult").innerHTML =
+            "Sum = " + sum;
+    }
+</script>
+
+<!-- e) Prime number -->
+<h2>e) Check Prime Number (do...while loop)</h2>
+Enter Number:
+<input type="number" id="primeNum">
+<button onclick="checkPrime()">Check</button>
+<p id="primeResult"></p>
+
+<script>
+    function checkPrime() {
+        var n = document.getElementById("primeNum").value;
+        var i = 2;
+        var flag = true;
+
+        if (n <= 1) {
+            flag = false;
+        } else {
+            do {
+                if (n % i == 0 && i != n) {
+                    flag = false;
+                    break;
+                }
+                i++;
+            } while (i <= n / 2);
+        }
+
+        if (flag) {
+            document.getElementById("primeResult").innerHTML =
+                n + " is a Prime number.";
+        } else {
+            document.getElementById("primeResult").innerHTML =
+                n + " is NOT a Prime number.";
+        }
+    }
+</script>
+</body>
+</html>

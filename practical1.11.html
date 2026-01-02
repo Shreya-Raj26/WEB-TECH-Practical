@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operations</title>
+</head>
+<body>
+
+<h2>JavaScript Arithmetic Operations using prompt()</h2>
+
+<script>
+    // Taking user inputs
+    var n1 = parseFloat(prompt("Enter first number: "));
+    var n2 = parseFloat(prompt("Enter second number: "));
+
+    // Asking user for operation
+    var op = prompt("Enter operation (+, -, *, /): ");
+
+    var result;
+
+    // Performing operation
+    if (op === "+") {
+        result = n1 + n2;
+    } else if (op === "-") {
+        result = n1 - n2;
+    } else if (op === "*") {
+        result = n1 * n2;
+    } else if (op === "/") {
+        result = n1 / n2;
+    } else {
+        alert("Invalid operation");
+    }
+
+    // result
+    alert("Result = " + result);
+</script>
+</body>
+</html>
+
+
+
+

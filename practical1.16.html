@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Length Validation</title>
+</head>
+<body>
+
+<h2>Password Validation</h2>
+
+Enter Password:
+<input type="password" id="password" oninput="checkPassword()">
+<br><br>
+
+<span id="message"></span>
+
+<script>
+    function checkPassword() {
+        var pwd = document.getElementById("password").value;
+
+        if (pwd.length < 6) {
+            document.getElementById("message").innerHTML =
+                "Password must be at least 6 characters";
+        } else {
+            document.getElementById("message").innerHTML =
+                "Password length is valid";
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced CSS Example</title>
+  <style>
+    /*background image for whole page*/
+    body {
+      background-image: url(
+        'https://tse2.mm.bing.net/th/id/OIP.-CZWVjlcSWe7dORAg2iUlgHaD2?pid=Api&P=0&h=180'
+      );
+      background-size: cover;
+      font-family: Arial;
+    }
+     
+    /*box model*/
+    .box {
+      background-color: white;
+      width: 60%;
+      margin: 40px auto;     /* Margin outside the box */
+      padding: 20px;          /* Padding inside the box */
+      border: 3px solid navy;    /*Border*/
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+     
+    h2 {
+      text-align: center;
+      color: navy;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>CSS Box Model</h2>
+    <p>
+      The box model includes <b>content</b>, <b>padding</b>, <b>border</b>, and <b>margin</b>.<br>
+      <b>Padding</b> adds space inside the box.<br>
+      <b>Margin</b> adds space outside.<br>
+      <b>Border</b> surrounds the content.
+    </p>
+  </div>
+
+</body>
+</html>
